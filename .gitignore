@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+dataset/
+logs/
+*.log
+*.onnx
+
+*.pth
+!gesture_model.pth
